@@ -1,0 +1,10 @@
+----- WEATHER REPORT -----
+City: Hyderabad
+Temperature: 38.23 °C
+Weather: Clouds
+Wind Speed: 3.6 km/h
+Humidity: 27%
+
+----- ENERGY RECOMMENDATION -----
+Recommended Source: Hydro Energy
+Reason: Moderate environmental conditions.
